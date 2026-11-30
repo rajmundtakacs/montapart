@@ -555,24 +555,6 @@ export const apartmentFacts: Record<string, Record<number, Partial<ApartmentUnit
       "parking": "zárt"
     }
   },
-  "natasa": {
-    "1": {
-      "capacity": "2-3",
-      "bedrooms": 1,
-      "hasLivingRoom": false,
-      "hasKitchen": true,
-      "hasTerrace": true,
-      "seaDistance": "100 m",
-      "amenities": [
-        "Klíma",
-        "TV",
-        "Internet",
-        "Vízforraló",
-        "Mikró"
-      ],
-      "parking": "utcán"
-    }
-  },
   "inex": {
     "1": {
       "capacity": 5,

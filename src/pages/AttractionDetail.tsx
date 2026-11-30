@@ -78,7 +78,7 @@ export default function AttractionDetail() {
         </div>
         {place.details.length > 0 && (
           <section aria-label="Hasznos tudnivalók a látogatáshoz" className="mt-10 sm:mt-14 rounded-3xl bg-sea-100 p-6 sm:p-9 lg:p-10">
-            <div className="grid md:grid-cols-3 gap-8">
+            <div className={place.details.length === 1 ? 'max-w-3xl' : 'grid md:grid-cols-3 gap-8'}>
               {place.details.map(detail => (
                 <div key={detail.label}>
                   <h2 className="font-display text-[22px] leading-snug font-semibold text-sea-800 mb-4">{detail.label}</h2>

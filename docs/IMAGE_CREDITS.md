@@ -1,5 +1,11 @@
 # Image credits
 
+## Podgorica and Sveti Nikola — 2026-11-30
+
+- Podgorica: [Millenium Bridge 2023](https://commons.wikimedia.org/wiki/File:Millenium_Bridge_2023.jpg) by Desemeus, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph shows the Moscow and Millennium bridges. Local file: `public/images/attractions/varosok/podgorica-millennium.jpg`.
+- Sveti Nikola (Hawaii): [01 Sveti Nikola island](https://commons.wikimedia.org/wiki/File:01_Sveti_Nikola_island.jpg) by BuhaM, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph shows the beach and chapel on Sveti Nikola Island near Budva. Local file: `public/images/attractions/strandok/sveti-nikola-hawaii.jpg`.
+- Both local images and their WebP variants are resized. List cards use a 4:3 crop in CSS. Each detail page links to the author/source and license beneath the photo, with the changes in the expandable photo information.
+
 ## Client follow-up — 2026-11-20, Netlify preview
 
 - The local homepage hero trial uses `main_vágva_3.HEIC` from the client's `cover ötletek` folder. The actual source is a 4000 × 2250 JPEG; responsive WebP files are `index/hero-client-coast.webp` and `index/hero-client-coast-mobile.webp`. The mobile version is cropped separately. The existing tint/softening remains CSS. No generative edits or enlargement; the original stays in Drive and the private local source cache. The previous hero remains available.

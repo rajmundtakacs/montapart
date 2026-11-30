@@ -172,7 +172,16 @@ export const beachPreviews: AttractionPlace[] = [
     "slug": "sveti-nikola",
     "name": "Sveti Nikola sziget (Hawaii)",
     "category": "strandok",
-    "images": [],
+    "images": [
+      "/images/attractions/strandok/sveti-nikola-hawaii.jpg"
+    ],
+    "photoCredit": {
+      "author": "BuhaM",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01_Sveti_Nikola_island.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "méretezve, a kártyán vágva"
+    },
     "description": [
       {
         "text": "„Sveti Nikola” sziget (Hawaii):",

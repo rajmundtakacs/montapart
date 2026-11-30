@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Building2, Images } from 'lucide-react';
+import { ArrowRight, Building2 } from 'lucide-react';
 import ResponsiveImage from '../components/ui/ResponsiveImage';
 import PageHeader from '../components/ui/PageHeader';
 import { hotels } from '../data/hotels';
@@ -13,7 +13,7 @@ export default function Hotels() {
           {hotels.map((hotel) => {
             const content = (
               <>
-                <div className="relative aspect-[4/3] overflow-hidden">
+                <div className="aspect-[4/3] overflow-hidden">
                   {hotel.image ? <ResponsiveImage
                     src={hotel.image}
                     sizes="(min-width: 1536px) 354px, (min-width: 1280px) calc(25vw - 30px), (min-width: 640px) calc(50vw - 36px), calc(100vw - 32px)"
@@ -25,11 +25,6 @@ export default function Hotels() {
                     <div className="flex h-full items-center justify-center bg-sea-100 text-sea-600" role="img" aria-label={`${hotel.name} – fénykép hamarosan`}>
                       <Building2 size={64} strokeWidth={1.25} aria-hidden="true" />
                     </div>
-                  )}
-                  {hotel.images && hotel.images.length > 0 && (
-                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-2 rounded-full bg-white/95 px-3 py-2 text-sm font-medium text-midnight shadow-sm">
-                      <Images size={17} aria-hidden="true" /> {hotel.images.length} kép
-                    </span>
                   )}
                 </div>
                 <div className={`relative p-5 ${hotel.slug ? 'pr-16' : ''}`}>

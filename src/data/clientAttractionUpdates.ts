@@ -2,6 +2,61 @@ import type { AttractionPlace } from './attractionDetails';
 // Client additions from the shared Drive document, 2026-11-19.
 export const clientAttractionUpdates: AttractionPlace[] = [
   {
+    "slug": "podgorica",
+    "name": "Podgorica",
+    "category": "varosok",
+    "images": [
+      "/images/attractions/varosok/podgorica-millennium.jpg"
+    ],
+    "photoCredit": {
+      "author": "Desemeus",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Millenium_Bridge_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "méretezve, a kártyán vágva"
+    },
+    "description": [
+      {
+        "text": "Podgorica: Montenegró fővárosában izgalmasan találkozik az oszmán kori múlt, a jugoszláv építészet és a modern fejlesztések világa. Podgorica a Morača és a Ribnica folyók találkozásánál fekszik – csakúgy, mint Magyarországon Tokaj a Tisza és Bodrog összefolyásánál –, így a természeti szépség és a városi élet egyedülálló ötvözete, amelynek pezsgő kávézókultúráját is érdemes kiélvezni.\n\nA városnézést ajánlott a modern Millenniumi hídnál kezdeni, majd átsétálni az óvárosba (Stara Varoš), ahol az oszmán korszakból fennmaradt szűk utcácskák és a 17. századi Óratorony (Sahat Kula) őrzik a régi idők hangulatát. Kihagyhatatlan látnivaló a monumentális, aranyozott freskókkal díszített Krisztus Feltámadása ortodox székesegyház, a festői Sastavci híd, valamint a középkori Ribnica erőd romjai. A kultúra kedvelőit a Petrović-palota kiállításai és a közeli dokleai római romok várják.\n\nA város felett magasodó Gorica-hegy kellemes sétautakkal és panorámával csábít. Tavasztól kora nyárig, illetve ősszel és télen pedig igazán hívogató látványosság a Podgoricától hét kilométerre délre található, a helyiek által „Niagaraként” emlegetett Cijevna-vízesés."
+      }
+    ],
+    "descriptionTitle": "Podgorica",
+    "details": [
+      {
+        "label": "Utazás Podgoricából a MontApart apartmanokhoz",
+        "paragraphs": [
+          [
+            {
+              "text": "A Magyarországról induló repülőgépek is a podgoricai reptéren landolnak, ahonnan kényelmesen lejuthat az adriai partvidékre, a MontApart apartmanjaihoz."
+            }
+          ],
+          [
+            {
+              "text": "Privát transzfer. ",
+              "bold": true
+            },
+            {
+              "text": "A legkényelmesebb megoldás, amellyel közvetlenül a szállásig utazhat. "
+            },
+            {
+              "text": "Nézze meg transzferajánlatunkat!",
+              "href": "/transfer"
+            }
+          ],
+          [
+            {
+              "text": "Vonattal. ",
+              "bold": true
+            },
+            {
+              "text": "Az Aerodrom elnevezésű vasúti megállóhely körülbelül másfél kilométerre van a termináltól. Kellemes időben, könnyű csomaggal ez egy 15–20 perces séta, de a nyári kánikulában érdemes inkább pár euróért taxit fogni a reptéren."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
     "slug": "lovcen-mauzoleum",
     "name": "Lovćen Njegoš-mauzóleum",
     "category": "nevezetessegek",

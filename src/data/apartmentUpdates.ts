@@ -333,6 +333,5 @@ export const apartmentOrder = [
   "sarga",
   "petrovac",
   "adria",
-  "natasa",
   "barna"
 ];

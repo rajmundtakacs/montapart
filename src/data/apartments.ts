@@ -417,28 +417,6 @@ const originalApartments: Apartment[] = [
       },
     ],
   },
-  {
-    slug: 'natasa',
-    name: 'Natasa Apartman',
-    description:
-      'Kényelmes apartman csodálatos tengerparti környezetben. A tengertől 100 méterre található, 2–3 fős apartman egy hálószobával, konyhával és terasszal várja vendégeit.',
-    thumbnail: '/images/apartmanok/natasa/thumbnail.JPG',
-    units: [
-      {
-        id: 1,
-        label: 'Apartman',
-        capacity: '2-3',
-        bedrooms: 1,
-        hasKitchen: true,
-        hasTerrace: true,
-        hasLivingRoom: false,
-        parking: 'utcán',
-        seaDistance: '100 m',
-        amenities: ['Internet', 'Klíma', 'TV', 'Mikró', 'Vízforraló'],
-        images: generateImages('/images/apartmanok/natasa/images', 'natasa', 11, 'JPG'),
-      },
-    ],
-  },
 ];
 
 export const apartments: Apartment[] = [
