@@ -2,9 +2,9 @@
 
 ## Podgorica and Sveti Nikola — 2026-11-30
 
-- Podgorica: [Millenium Bridge 2023](https://commons.wikimedia.org/wiki/File:Millenium_Bridge_2023.jpg) by Desemeus, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph shows the Moscow and Millennium bridges. Local file: `public/images/attractions/varosok/podgorica-millennium.jpg`.
+- Podgorica: [Daytime view of the Millennium Bridge from Podgorički park](https://unsplash.com/photos/a-large-white-bridge-over-a-river-next-to-a-tall-building-2LYV9OBX9W0) by Denis Ismailaj, available under the [Unsplash License](https://unsplash.com/license). Local file: `public/images/attractions/varosok/podgorica-millennium.jpg`.
 - Sveti Nikola (Hawaii): [01 Sveti Nikola island](https://commons.wikimedia.org/wiki/File:01_Sveti_Nikola_island.jpg) by BuhaM, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph shows the beach and chapel on Sveti Nikola Island near Budva. Local file: `public/images/attractions/strandok/sveti-nikola-hawaii.jpg`.
-- Both local images and their WebP variants are resized. List cards use a 4:3 crop in CSS. Each detail page links to the author/source and license beneath the photo, with the changes in the expandable photo information.
+- Both local images and their WebP variants are resized. List cards and the Podgorica detail photo use a 4:3 crop in CSS. On each detail page, the information icon beneath the photo opens the author/source and license links and the modification note.
 
 ## Client follow-up — 2026-11-20, Netlify preview
 

@@ -5,15 +5,16 @@ export const clientAttractionUpdates: AttractionPlace[] = [
     "slug": "podgorica",
     "name": "Podgorica",
     "category": "varosok",
+    "cropDetailImage": true,
     "images": [
       "/images/attractions/varosok/podgorica-millennium.jpg"
     ],
     "photoCredit": {
-      "author": "Desemeus",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Millenium_Bridge_2023.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "changes": "méretezve, a kártyán vágva"
+      "author": "Denis Ismailaj",
+      "sourceUrl": "https://unsplash.com/photos/a-large-white-bridge-over-a-river-next-to-a-tall-building-2LYV9OBX9W0",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "changes": "méretezve, 4:3 arányban megjelenítve"
     },
     "description": [
       {

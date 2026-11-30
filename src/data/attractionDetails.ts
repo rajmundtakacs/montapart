@@ -16,6 +16,7 @@ export interface AttractionPlace {
   images: string[];
   cardImage?: string;
   imagePosition?: string;
+  cropDetailImage?: boolean;
   photoCredit?: PhotoCredit;
   description: TextRun[];
   descriptionTitle?: string;
